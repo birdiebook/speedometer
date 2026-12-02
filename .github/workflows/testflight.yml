@@ -22,7 +22,9 @@ concurrency:
 jobs:
   testflight:
     if: github.repository == 'birdiebook/speedometer'
-    runs-on: macos-latest
+    # macos-15, like app.yml: on 2026-12-02 macos-latest (macos-26) got no runner in 15 minutes while macos-15 got
+    # one at once. Xcode is pinned to 26 below, which App Store Connect requires for uploads.
+    runs-on: macos-15
     timeout-minutes: 45
     permissions:
       contents: write
@@ -66,7 +68,7 @@ jobs:
 
       - uses: maxim-lobanov/setup-xcode@v1
         with:
-          xcode-version: latest-stable
+          xcode-version: '26'
 
       - uses: actions/setup-python@v5
         with:
