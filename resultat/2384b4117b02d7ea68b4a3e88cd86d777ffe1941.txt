@@ -1,21 +1,21 @@
-2384b4117b02d7ea68b4a3e88cd86d777ffe1941 claude/loving-shannon-agtgfg 2026-12-02T16:14:15Z run 46923478435
+2384b4117b02d7ea68b4a3e88cd86d777ffe1941 main 2026-12-02T16:14:19Z run 46923476215
 == swift-release
 GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 12 s
 Långsammast (av 64):
-      0.1 s  NeedleGlideTests.testANewValueDuringAGlideCarriesOnFromWhereTheNeedleIs
+      0.1 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.1 s  TripEngineTests.testAPositionWithoutSpeedIsAStopNotMissingGPS
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
-      0.0 s  TrailTests.testCodableRoundTrip
-      0.0 s  DialAndFormatTests.testAverageFormat
+      0.0 s  NeedleGlideTests.testTheGlideNeverGoesPastTheNewValueOrBack
+      0.0 s  NeedleGlideTests.testEvenStepsEverySecondTurnTheNeedleAtAnEvenPace
       0.0 s  TripEngineTests.testTripCodableRoundTrip
-      0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.0 s  TrailTests.testCodableRoundTrip
+      0.0 s  NeedleGlideTests.testWithTheEngineTheNeedleNeverStandsStillAndNeverPassesTheMax
+      0.0 s  NeedleGlideTests.testNoKinks
+      0.0 s  DialAndFormatTests.testAverageFormat
       0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
       0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
       0.0 s  TripEngineTests.testSmoothingFollowsTheExponentialAndConverges
       0.0 s  TripEngineTests.testShortDipDoesNotPause
       0.0 s  TripEngineTests.testSamplesWithoutAPositionAreIgnored
-      0.0 s  TripEngineTests.testRidingWithoutSpeedPausesAfterThreeSecondsAndLosesGPSAfterFifteen
-      0.0 s  TripEngineTests.testResumesAtOnePointFour
-      0.0 s  TripEngineTests.testRestoredTripStartsInFindingGPSWithItsNumbers
-      0.0 s  TripEngineTests.testResetClearsTheTripAndKeepsTheMode
 
 == metod-och-beslut: success
