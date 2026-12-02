@@ -22,6 +22,13 @@ struct SpeedometerApp: App {
                     default: break // inactive is a moment between the two (control centre, app switcher)
                     }
                 }
+                // BESLUT B17: closed in the app switcher while running in the background, the GPS goes off at once.
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.willTerminateNotification)) { _ in
+                    #if DEBUG
+                    if DemoMode.name != nil { return }
+                    #endif
+                    store.terminate()
+                }
         }
     }
 

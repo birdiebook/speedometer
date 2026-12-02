@@ -102,5 +102,7 @@ senaste av: senaste provet som rullade (M3), när appen gick till bakgrunden och
 - I sparläget väcks full GPS när ett prov ligger mer än **100 m** från sparlägets första prov, eller när turen rullar.
   Var det ett falskt larm går den tillbaka till sparläget efter 2 min.
 - Efter **60 min** utan rullning stängs GPS av helt, tills appen öppnas.
+- Stängs appen i appväxlaren stängs GPS av direkt, tills appen öppnas igen (iOS meddelar att appen avslutas
+  medan den kör i bakgrunden).
 Kontrollen görs vid varje prov och en gång i sekunden. Status: antaganden. 100 m ligger över hur mycket en position
 från wifi brukar hoppa; i gengäld kan början efter ett stopp, upp till ett par hundra meter, bli en prickad bit (M9).

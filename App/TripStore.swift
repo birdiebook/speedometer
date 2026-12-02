@@ -84,6 +84,15 @@ final class TripStore: ObservableObject {
         applyPlan()
     }
 
+    /// BESLUT B17: the app is closed in the app switcher while it runs in the background. The GPS and its background
+    /// session end at once; the trip and the trail are saved.
+    func terminate() {
+        save()
+        plan.close()
+        applyPlan()
+        saveTrail()
+    }
+
     /// METOD M11: tells the location source when the plan changes its mode; off also stops the timer.
     private func applyPlan() {
         guard plan.mode != appliedMode else { return }

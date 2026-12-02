@@ -88,6 +88,21 @@ final class GPSPlanTests: XCTestCase {
         XCTAssertEqual(p.mode, .full)
     }
 
+    func testClosingTheAppTurnsTheGPSOffAtOnceEvenMidRide() {
+        var p = GPSPlan()
+        p.foreground(now: 0)
+        p.sample(moving(0), riding: true, now: 0)
+        p.background(now: 10)
+        XCTAssertEqual(p.mode, .full)
+        p.close()
+        XCTAssertEqual(p.mode, .off)
+        p.sample(moving(11), riding: true, now: 11) // a sample already on its way does not restart it
+        p.tick(now: 12)
+        XCTAssertEqual(p.mode, .off)
+        p.foreground(now: 100)
+        XCTAssertEqual(p.mode, .full)
+    }
+
     func testTheBackgroundTimeRestartsEachTime() {
         var p = GPSPlan()
         p.foreground(now: 0)

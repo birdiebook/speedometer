@@ -50,6 +50,13 @@ public struct GPSPlan {
         update(now: now)
     }
 
+    /// BESLUT B17: the app is closed in the app switcher. The GPS goes off at once, also mid-ride, until the app
+    /// opens again.
+    public mutating func close() {
+        mode = .off
+        anchor = nil
+    }
+
     /// After the engine has taken `sample`; `riding` is its state afterwards.
     public mutating func sample(_ sample: GPSSample, riding: Bool, now: TimeInterval) {
         if riding { lastRiding = now }

@@ -132,6 +132,8 @@ varför appen läser plats i bakgrunden (svaret: för att mäta en pågående cy
 Bortvalt: en start- och stoppknapp (bryter BESLUT B6; glömd start ger ingen tur och glömt stopp GPS i timmar), att
 stänga av GPS efter 10 minuter utan rullning (ett längre stopp bröt turen) och "Always" (onödigt och en större fråga
 till användaren).
+Ändrat 2026-12-02 (ägaren, efter bygge 5): stängs appen i appväxlaren (dras upp) stängs GPS av direkt, också mitt i
+en tur, och turen sparas. Att gå till hemskärmen eller släcka skärmen fortsätter turen som förut.
 
 ## B18 — En fast skala som tänds efter hand
 
