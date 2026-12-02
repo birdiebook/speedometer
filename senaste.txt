@@ -1,10 +1,8 @@
-6cb96907dbdf3cfb29dc891627cbbb744dfd0d8d main 2026-12-02T16:11:15Z run 46923063512
+2384b4117b02d7ea68b4a3e88cd86d777ffe1941 claude/loving-shannon-agtgfg 2026-12-02T16:14:15Z run 46923478435
 == swift-release
-GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 8 s
+GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 12 s
 Långsammast (av 64):
-      0.1 s  DialAndFormatTests.testDistanceFormat
-      0.1 s  TrailTests.testTheEngineRecordsOnlyWhileRidingAndOnlyWithCoordinates
-      0.1 s  DialAndFormatTests.testTheScaleRunsFromZeroToTwoHundredSixtyKmh
+      0.1 s  NeedleGlideTests.testANewValueDuringAGlideCarriesOnFromWhereTheNeedleIs
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
       0.0 s  TrailTests.testCodableRoundTrip
       0.0 s  DialAndFormatTests.testAverageFormat
@@ -17,5 +15,7 @@ Långsammast (av 64):
       0.0 s  TripEngineTests.testSamplesWithoutAPositionAreIgnored
       0.0 s  TripEngineTests.testRidingWithoutSpeedPausesAfterThreeSecondsAndLosesGPSAfterFifteen
       0.0 s  TripEngineTests.testResumesAtOnePointFour
+      0.0 s  TripEngineTests.testRestoredTripStartsInFindingGPSWithItsNumbers
+      0.0 s  TripEngineTests.testResetClearsTheTripAndKeepsTheMode
 
 == metod-och-beslut: success
