@@ -1,16 +1,16 @@
-a9eeba52a43dd5a65d36cbf9720ebea0036c337b main 2026-12-02T20:45:07Z run 46966654768
+a9eeba52a43dd5a65d36cbf9720ebea0036c337b claude/loving-shannon-agtgfg 2026-12-02T20:45:20Z run 46966659305
 == swift-release
-GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 13 s
+GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 9 s
 Långsammast (av 65):
-      0.1 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
-      0.1 s  TripEngineTests.testAutoPauseAfterThreeSecondsBelowThreshold
+      0.1 s  NeedleGlideTests.testWithTheEngineTheNeedleNeverStandsStillAndNeverPassesTheMax
+      0.1 s  NeedleGlideTests.testNoKinks
       0.1 s  DialAndFormatTests.testDistanceFormat
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
       0.0 s  TrailTests.testCodableRoundTrip
-      0.0 s  TrailTests.testAPointCloserThanTheSpacingIsSkipped
       0.0 s  DialAndFormatTests.testAverageFormat
       0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
       0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
       0.0 s  TripEngineTests.testSmoothingFollowsTheExponentialAndConverges
       0.0 s  TripEngineTests.testShortDipDoesNotPause
