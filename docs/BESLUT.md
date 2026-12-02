@@ -31,9 +31,11 @@ macOS. Bortvalt: Codemagic, vars 500 minuter i månaden delas med de andra appar
 
 ## B5 — Formen: en visare
 
-Valt: en skärm med en visartavla (skissens variant A). Skalan går 0–60 km/h, eller 0–40 mph (BESLUT B7), över
-240°. En orange markering stannar vid turens högsta fart, så att max inte behöver ett eget fält. Under tavlan:
+Valt: en skärm med en visartavla (skissens variant A). Skalan går över 240°, i km/h eller mph (BESLUT B7), är
+tätare ju högre farten är och tänds efter hand (BESLUT B18). En orange markering stannar vid turens högsta fart, så att max inte behöver ett eget fält. Under tavlan:
 distance, time och avg. Lägena är riding, paused och finding GPS. Appen följer telefonens ljusa och mörka läge.
+Visaren glider jämnt till varje ny fart, som i en bil som accelererar, i stället för att hoppa dit (ägaren
+2026-11-18, efter första provturen; METOD M2).
 Mätaren är appens enda skärm; det som kommer till ligger bakom menyn (BESLUT B14), som Trail (BESLUT B16).
 Bortvalt: en båge (variant B) och en rullande skala (variant C). Skäl: visaren är det som ger känslan av en bil,
 och ägaren valde den.
@@ -130,3 +132,17 @@ varför appen läser plats i bakgrunden (svaret: för att mäta en pågående cy
 Bortvalt: en start- och stoppknapp (bryter BESLUT B6; glömd start ger ingen tur och glömt stopp GPS i timmar), att
 stänga av GPS efter 10 minuter utan rullning (ett längre stopp bröt turen) och "Always" (onödigt och en större fråga
 till användaren).
+
+## B18 — En fast skala som tänds efter hand
+
+Valt (ägaren 2026-11-18; numrerat B18 när det mergades 2026-12-02, efter Trail och B17): appen görs i första hand för cykel och bil, men ska fungera även fortare. Skalan är fast,
+som på vissa bilar: en siffra var 10:e km/h upp till 100 och var 20:e upp till 260, aldrig större glapp, och
+avstånden krymper jämnt ju högre farten är (METOD M6). Som på Saabs nattpanel är bara delen upp till 100 km/h tänd
+från början. När turen går fortare tänds nästa siffra vid slutet, och inget som redan syns flyttas. En
+nollställning släcker dem igen. Över 260 km/h stannar visaren vid slutet och den stora siffran visar farten, så även
+ett höghastighetståg fungerar.
+Bortvalt, provat samma dag i simuleringar: en skala som byter steg (0–60, 0–120, 0–180 …), där hoppet från 60 till
+120 blev för mycket, och en skala utan slut med siffrorna 100, 200 och 500, där glappen blev för stora. Också
+bortvalt: en fast linjär skala och en inställning (BESLUT B6). Kostnad: cykelfarten får mindre vinkel än i bygge 2,
+17° per tiotal i stället för 40°.
+Omprövas: om skalan känns trång på cykeln.

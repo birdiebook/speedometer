@@ -2,8 +2,9 @@
 import SwiftUI
 import SpeedKit
 
-/// Debug-only screenshot mode: `-demo <riding|paused|finding|locationOff|menu|trail|trailFinger>` draws the screen
-/// with fixed values, with no store and no location. Compiled out of Release, so the shipped app has no such path.
+/// Debug-only screenshot mode: `-demo <riding|paused|finding|locationOff|fast|menu|trail|trailFinger>` draws
+/// the screen with fixed values, with no store and no location. Compiled out of Release, so the shipped app has
+/// no such path.
 enum DemoMode {
     static var name: String? {
         let args = ProcessInfo.processInfo.arguments
@@ -16,6 +17,8 @@ struct DemoView: View {
     let name: String
 
     private let trip = Trip(distance: 12_400, movingTime: 2052, maxSpeed: 11.472)
+    /// A car on the motorway at 130 km/h with a max of 152: the scale is lit up to 160 (BESLUT B18).
+    private let fastTrip = Trip(distance: 86_000, movingTime: 2940, maxSpeed: 42.2)
 
     private var unit: SpeedUnit {
         let system = Locale.current.measurementSystem
@@ -30,6 +33,8 @@ struct DemoView: View {
             SpeedometerScreen(speed: nil, state: .findingGPS, trip: Trip(), unit: unit, locationOff: false)
         case "locationOff":
             SpeedometerScreen(speed: nil, state: .findingGPS, trip: Trip(), unit: unit, locationOff: true)
+        case "fast":
+            SpeedometerScreen(speed: 36.1, state: .riding, trip: fastTrip, unit: unit, locationOff: false, onMenu: {})
         case "menu": // BESLUT B14
             SpeedometerScreen(speed: 7.5, state: .riding, trip: trip, unit: unit, locationOff: false, onMenu: {})
                 .sheet(isPresented: .constant(true)) { MenuSheet(onTrail: {}) }

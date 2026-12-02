@@ -18,7 +18,7 @@ Klart när:
 - Ägaren: appen i App Store Connect (bundle-id `se.birdiebook.speedometer`) och hemligheterna i repots Actions.
 - Appikonen (klar, BESLUT B12).
 - `testflight.yml` grönt (BESLUT B13): bygge 1 uppladdat 2026-11-17, första försöket; bygge 2 samma kväll med rättelsen i METOD M1 och M3 (position utan fart
-  är stillastående). Kvar: provtur på cykeln.
+  är stillastående). Första provturen 2026-11-18 med bygge 2: appen fungerar, men visaren hoppade en gång i sekunden.
 - **Bygge 3** uppladdat 2026-11-20 efter ägarens ja: 15 s innan finding GPS och paus efter 3 s utan fart även utan
   positioner (METOD M3), ingen PAUSED före första turen (BESLUT B15), och Trail (BESLUT B16): menyn (B14), spåret
   (METOD M9) och sidan (METOD M10, FORM.md). Kvar: provtur på cykeln. Tuna konstanterna i METOD M2–M3 och M9, och
@@ -27,6 +27,9 @@ Klart när:
 - **Bygge 4** uppladdat 2026-12-02 efter ägarens ja (på macos-15 med Xcode 26.3; macos-latest fick ingen maskin): hela turen med skärmen släckt, utan startknapp (BESLUT B17, METOD M11). Provtur med
   telefonen låst i fickan, gärna med ett stopp på över 2 min: spåret ska vara helt utom en kort bit efter stoppet,
   och den blå platsmarkeringen ska försvinna en timme efter turen.
+- **Bygge 5** (efter ägarens ja): från första provturen en visare som glider i stället för att hoppa (METOD M2)
+  och en fast skala som tänds efter hand, för cykel och bil i första hand (BESLUT B18, METOD M6). Gjort 2026-11-18
+  men mergat först 2026-12-02. Provturer på cykel, i bil och på tåg; konstanterna i METOD M1–M3 tunas.
 
 ## E3 — Publiceringen
 

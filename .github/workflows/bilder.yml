@@ -92,6 +92,8 @@ jobs:
           shot dark-trail dark en_SE trail
           shot light-trail light en_SE trail
           shot dark-trail-finger dark en_SE trailFinger
+          shot dark-fast dark en_SE fast
+          shot dark-fast-mph dark en_US fast
           # Real path: simulated GPS, no demo.
           xcrun simctl ui "$UDID" appearance dark
           xcrun simctl privacy "$UDID" grant location "$BID" || true
@@ -111,7 +113,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          want="dark-riding dark-paused dark-finding dark-locationoff light-riding dark-riding-mph dark-menu dark-trail light-trail dark-trail-finger real-moving real-stopped"
+          want="dark-riding dark-paused dark-finding dark-locationoff light-riding dark-riding-mph dark-fast dark-fast-mph dark-menu dark-trail light-trail dark-trail-finger real-moving real-stopped"
           missing=""
           for n in $want; do [ -s "$OUT/$n.png" ] || missing="$missing $n"; done
           {
