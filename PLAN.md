@@ -30,6 +30,9 @@ Klart när:
 - **Bygge 5** uppladdat 2026-12-02 efter ägarens ja, ovanpå bygge 4: från första provturen en visare som glider i stället för att hoppa (METOD M2)
   och en fast skala som tänds efter hand, för cykel och bil i första hand (BESLUT B18, METOD M6). Gjort 2026-11-18
   men mergat först 2026-12-02. Provturer på cykel, i bil och på tåg; konstanterna i METOD M1–M3 tunas.
+- **Bygge 6** uppladdat 2026-12-02 efter ägarens ja: GPS av direkt när appen stängs i appväxlaren, också mitt i en
+  tur (BESLUT B17, METOD M11). Prova: stäng appen och se att den blå platsmarkeringen försvinner. Ligger den kvar,
+  starta om telefonen en gång (iOS kan låsa markeringen efter en uppdatering medan GPS var på) och prova igen.
 
 ## E3 — Publiceringen
 
