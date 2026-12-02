@@ -1,0 +1,25 @@
+6cb96907dbdf3cfb29dc891627cbbb744dfd0d8d claude/loving-shannon-agtgfg 2026-12-02T16:22:52Z run 46922742589
+== bilder (simulator screenshots)
+GRÖNT: every shot exists
+dark-fast-mph.png
+dark-fast.png
+dark-finding.png
+dark-locationoff.png
+dark-menu.png
+dark-paused.png
+dark-riding-mph.png
+dark-riding.png
+dark-trail-finger.png
+dark-trail.png
+light-riding.png
+light-trail.png
+real-moving.png
+real-stopped.png
+== location samples seen by the app (DEBUG log)
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
+stderr bytes: none, log bytes:      987
