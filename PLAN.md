@@ -27,7 +27,7 @@ Klart när:
 - **Bygge 4** uppladdat 2026-12-02 efter ägarens ja (på macos-15 med Xcode 26.3; macos-latest fick ingen maskin): hela turen med skärmen släckt, utan startknapp (BESLUT B17, METOD M11). Provtur med
   telefonen låst i fickan, gärna med ett stopp på över 2 min: spåret ska vara helt utom en kort bit efter stoppet,
   och den blå platsmarkeringen ska försvinna en timme efter turen.
-- **Bygge 5** (efter ägarens ja): från första provturen en visare som glider i stället för att hoppa (METOD M2)
+- **Bygge 5** uppladdat 2026-12-02 efter ägarens ja, ovanpå bygge 4: från första provturen en visare som glider i stället för att hoppa (METOD M2)
   och en fast skala som tänds efter hand, för cykel och bil i första hand (BESLUT B18, METOD M6). Gjort 2026-11-18
   men mergat först 2026-12-02. Provturer på cykel, i bil och på tåg; konstanterna i METOD M1–M3 tunas.
 
