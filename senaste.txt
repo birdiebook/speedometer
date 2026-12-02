@@ -1,12 +1,12 @@
-6cb96907dbdf3cfb29dc891627cbbb744dfd0d8d claude/loving-shannon-agtgfg 2026-12-02T16:09:20Z run 46922742512
+6cb96907dbdf3cfb29dc891627cbbb744dfd0d8d main 2026-12-02T16:11:15Z run 46923063512
 == swift-release
-GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 9 s
+GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 8 s
 Långsammast (av 64):
-      0.1 s  TrailTests.testCodableRoundTrip
-      0.1 s  TrailTests.testTheLayoutIsNorthUpAndKeepsTheAspect
-      0.1 s  TrailTests.testResetClearsTheTrailWithTheTrip
+      0.1 s  DialAndFormatTests.testDistanceFormat
+      0.1 s  TrailTests.testTheEngineRecordsOnlyWhileRidingAndOnlyWithCoordinates
+      0.1 s  DialAndFormatTests.testTheScaleRunsFromZeroToTwoHundredSixtyKmh
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
-      0.0 s  TrailTests.testAnEmptyTrailHasNoLayout
+      0.0 s  TrailTests.testCodableRoundTrip
       0.0 s  DialAndFormatTests.testAverageFormat
       0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
