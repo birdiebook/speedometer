@@ -1,0 +1,21 @@
+6cb96907dbdf3cfb29dc891627cbbb744dfd0d8d claude/loving-shannon-agtgfg 2026-12-02T16:09:20Z run 46922742512
+== swift-release
+GRÖNT: 64 test, 0 fel, 0 s i testerna, bygget 9 s
+Långsammast (av 64):
+      0.1 s  TrailTests.testCodableRoundTrip
+      0.1 s  TrailTests.testTheLayoutIsNorthUpAndKeepsTheAspect
+      0.1 s  TrailTests.testResetClearsTheTrailWithTheTrip
+      0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
+      0.0 s  TrailTests.testAnEmptyTrailHasNoLayout
+      0.0 s  DialAndFormatTests.testAverageFormat
+      0.0 s  TripEngineTests.testTripCodableRoundTrip
+      0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
+      0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
+      0.0 s  TripEngineTests.testSmoothingFollowsTheExponentialAndConverges
+      0.0 s  TripEngineTests.testShortDipDoesNotPause
+      0.0 s  TripEngineTests.testSamplesWithoutAPositionAreIgnored
+      0.0 s  TripEngineTests.testRidingWithoutSpeedPausesAfterThreeSecondsAndLosesGPSAfterFifteen
+      0.0 s  TripEngineTests.testResumesAtOnePointFour
+
+== metod-och-beslut: success
