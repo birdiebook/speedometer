@@ -1,12 +1,14 @@
-4d3d9a96e28d8ba03914051fa4c1cb47f6806d42 main 2026-12-02T15:21:19Z run 46913319452
+7a679281f1b043a60a815031aed41d5f46007e27 main 2026-12-02T15:43:00Z run 46917803893
 == swift-release
-GRÖNT: 55 test, 0 fel, 0 s i testerna, bygget 10 s
+GRÖNT: 55 test, 0 fel, 1 s i testerna, bygget 5 s
 Långsammast (av 55):
-      0.1 s  TripEngineTests.testAverageSpeed
+      0.2 s  TrailTests.testCodableRoundTrip
+      0.1 s  TripEngineTests.testRestoredTripStartsInFindingGPSWithItsNumbers
+      0.1 s  TripEngineTests.testAPositionWithoutSpeedKeepsTheGPSAlive
+      0.1 s  TrailTests.testAPointCloserThanTheSpacingIsSkipped
+      0.1 s  TrailTests.testAJumpIsAGap
+      0.1 s  DialAndFormatTests.testDialAnglesImperial
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
-      0.0 s  TrailTests.testTheInsetAndTheCentring
-      0.0 s  TrailTests.testCodableRoundTrip
-      0.0 s  DialAndFormatTests.testAverageFormat
       0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
       0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
@@ -15,7 +17,5 @@ Långsammast (av 55):
       0.0 s  TripEngineTests.testShortDipDoesNotPause
       0.0 s  TripEngineTests.testSamplesWithoutAPositionAreIgnored
       0.0 s  TripEngineTests.testRidingWithoutSpeedPausesAfterThreeSecondsAndLosesGPSAfterFifteen
-      0.0 s  TripEngineTests.testResumesAtOnePointFour
-      0.0 s  TripEngineTests.testRestoredTripStartsInFindingGPSWithItsNumbers
 
 == metod-och-beslut: success
