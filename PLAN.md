@@ -24,7 +24,7 @@ Klart när:
   (METOD M9) och sidan (METOD M10, FORM.md). Kvar: provtur på cykeln. Tuna konstanterna i METOD M2–M3 och M9, och
   pröva att stänga Trail med ett svep nedåt (ett svep som börjar på spåret visar farten i stället).
   Provturen visade att spåret tappades med skärmen släckt.
-- **Bygge 4** (efter ägarens ja): hela turen med skärmen släckt, utan startknapp (BESLUT B17, METOD M11). Provtur med
+- **Bygge 4** uppladdat 2026-12-02 efter ägarens ja (på macos-15 med Xcode 26.3; macos-latest fick ingen maskin): hela turen med skärmen släckt, utan startknapp (BESLUT B17, METOD M11). Provtur med
   telefonen låst i fickan, gärna med ett stopp på över 2 min: spåret ska vara helt utom en kort bit efter stoppet,
   och den blå platsmarkeringen ska försvinna en timme efter turen.
 
