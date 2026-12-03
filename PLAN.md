@@ -39,6 +39,9 @@ Klart när:
 - **Bygge 7** uppladdat 2026-12-03 efter ägarens ja: bakgrundsflaggorna bara på medan GPS går (BESLUT B17). Prova
   efter en omstart av telefonen: öppna appen, dra upp kortet i appväxlaren och se att den blå markeringen försvinner.
   Tryck inte på markeringen, det öppnar appen och slår på GPS.
+  2026-12-03 (ägaren): samma fel i bygge 7. Till nästa bygge: ingen `CLBackgroundActivitySession`. Apple beskriver
+  den som ett grepp på systemnivå som kan överleva appen och starta om den; utan den hålls platsen i bakgrunden av
+  `allowsBackgroundLocationUpdates` och dör med appen.
 
 ## E3 — Publiceringen
 

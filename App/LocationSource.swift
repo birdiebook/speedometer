@@ -10,10 +10,11 @@ final class LocationSource: NSObject, CLLocationManagerDelegate {
     var onAuthorizationChange: ((CLAuthorizationStatus) -> Void)?
 
     private let manager = CLLocationManager()
-    /// BESLUT B17: keeps the "When In Use" app in use in the background while the GPS runs.
-    private var backgroundSession: CLBackgroundActivitySession?
     /// Whether the store wants updates; an authorization change must not start them otherwise.
     private var wanted = false
+    /// Whether updates run. A change between full and saving only sets accuracy and filter on the running updates,
+    /// since a "When In Use" app cannot start them in the background.
+    private var running = false
 
     override init() {
         super.init()
@@ -53,26 +54,27 @@ final class LocationSource: NSObject, CLLocationManagerDelegate {
         beginUpdatesIfAllowed()
     }
 
-    /// BESLUT B17: the GPS off, the background session ended and the background flags cleared, so that iOS lets go
-    /// of its blue location indicator.
+    /// BESLUT B17: the GPS off and the background flags cleared, so that iOS lets go of its blue location indicator.
     private func stop() {
         wanted = false
+        running = false
         manager.stopUpdatingLocation()
-        backgroundSession?.invalidate()
-        backgroundSession = nil
         manager.allowsBackgroundLocationUpdates = false
         manager.showsBackgroundLocationIndicator = false
     }
 
+    /// BESLUT B17: updates started in the foreground go on in the background through `allowsBackgroundLocationUpdates`
+    /// and `UIBackgroundModes: location` (project.yml), and end with the app. No `CLBackgroundActivitySession`: Apple
+    /// describes it as a system-wide hold that outlives the app and can relaunch it, and with it the blue indicator
+    /// stayed on after the app was closed in the app switcher (builds 6 and 7).
     private func beginUpdatesIfAllowed() {
-        guard wanted else { return }
+        guard wanted, !running else { return }
         switch manager.authorizationStatus {
         case .authorizedWhenInUse, .authorizedAlways:
-            // BESLUT B17: needs `UIBackgroundModes: location` in Info.plist (project.yml).
             manager.allowsBackgroundLocationUpdates = true
             manager.showsBackgroundLocationIndicator = true
-            if backgroundSession == nil { backgroundSession = CLBackgroundActivitySession() }
             manager.startUpdatingLocation()
+            running = true
         default:
             break
         }
@@ -80,6 +82,10 @@ final class LocationSource: NSObject, CLLocationManagerDelegate {
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         onAuthorizationChange?(manager.authorizationStatus)
+        switch manager.authorizationStatus {
+        case .authorizedWhenInUse, .authorizedAlways: break
+        default: running = false // iOS has stopped the updates
+        }
         beginUpdatesIfAllowed()
     }
 
