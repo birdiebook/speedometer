@@ -33,6 +33,9 @@ Klart när:
 - **Bygge 6** uppladdat 2026-12-02 efter ägarens ja: GPS av direkt när appen stängs i appväxlaren, också mitt i en
   tur (BESLUT B17, METOD M11). Prova: stäng appen och se att den blå platsmarkeringen försvinner. Ligger den kvar,
   starta om telefonen en gång (iOS kan låsa markeringen efter en uppdatering medan GPS var på) och prova igen.
+  2026-12-03 (ägaren): markeringen ligger kvar när kortet dras upp. Till nästa bygge: bakgrundsflaggorna är bara på
+  medan GPS går och nollställs när den stängs av; en rapport på Apples forum (iOS 27) såg markeringen fastna med
+  flaggorna kvar fast GPS var av.
 
 ## E3 — Publiceringen
 

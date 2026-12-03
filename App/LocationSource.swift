@@ -22,9 +22,8 @@ final class LocationSource: NSObject, CLLocationManagerDelegate {
         manager.activityType = .fitness
         manager.distanceFilter = kCLDistanceFilterNone
         manager.pausesLocationUpdatesAutomatically = false
-        // BESLUT B17: needs `UIBackgroundModes: location` in Info.plist (project.yml).
-        manager.allowsBackgroundLocationUpdates = true
-        manager.showsBackgroundLocationIndicator = true
+        // BESLUT B17: the background flags are set only while the GPS runs (`beginUpdatesIfAllowed`), so that a
+        // manager with the GPS off, or one made when iOS relaunches the app, never holds them.
     }
 
     var authorizationStatus: CLAuthorizationStatus { manager.authorizationStatus }
@@ -54,18 +53,24 @@ final class LocationSource: NSObject, CLLocationManagerDelegate {
         beginUpdatesIfAllowed()
     }
 
-    /// BESLUT B17: the GPS off, the background session ended.
+    /// BESLUT B17: the GPS off, the background session ended and the background flags cleared, so that iOS lets go
+    /// of its blue location indicator.
     private func stop() {
         wanted = false
         manager.stopUpdatingLocation()
         backgroundSession?.invalidate()
         backgroundSession = nil
+        manager.allowsBackgroundLocationUpdates = false
+        manager.showsBackgroundLocationIndicator = false
     }
 
     private func beginUpdatesIfAllowed() {
         guard wanted else { return }
         switch manager.authorizationStatus {
         case .authorizedWhenInUse, .authorizedAlways:
+            // BESLUT B17: needs `UIBackgroundModes: location` in Info.plist (project.yml).
+            manager.allowsBackgroundLocationUpdates = true
+            manager.showsBackgroundLocationIndicator = true
             if backgroundSession == nil { backgroundSession = CLBackgroundActivitySession() }
             manager.startUpdatingLocation()
         default:
