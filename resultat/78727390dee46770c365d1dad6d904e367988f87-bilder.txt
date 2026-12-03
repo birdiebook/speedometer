@@ -1,4 +1,4 @@
-78727390dee46770c365d1dad6d904e367988f87 claude/tender-heisenberg-h7xjhg 2026-12-03T21:31:37Z run 47204809448
+78727390dee46770c365d1dad6d904e367988f87 main 2026-12-03T21:52:25Z run 47208031930
 == bilder (simulator screenshots)
 GRÖNT: every shot exists
 dark-fast-mph.png
@@ -22,4 +22,4 @@ LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
 LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
 LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
 LOC speed=7.50 speedAcc=-1.00 hAcc=5.0
-stderr bytes: none, log bytes:     1221
+stderr bytes: none, log bytes:     1065
