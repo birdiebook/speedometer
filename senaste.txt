@@ -1,21 +1,21 @@
-d09214cb6ad3cdf1214abac7375cea745d8ea2a5 claude/tender-heisenberg-h7xjhg 2026-12-03T20:46:46Z run 47199395769
+d09214cb6ad3cdf1214abac7375cea745d8ea2a5 main 2026-12-03T20:48:52Z run 47199787602
 == swift-release
-GRÖNT: 65 test, 0 fel, 1 s i testerna, bygget 9 s
+GRÖNT: 65 test, 0 fel, 1 s i testerna, bygget 7 s
 Långsammast (av 65):
-      0.1 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
-      0.1 s  TripEngineTests.testDistanceIsRawSpeedTimesDeltaWithTheDeltaCapped
-      0.1 s  TripEngineTests.testAverageSpeed
-      0.1 s  TripEngineTests.testAutoPauseAfterThreeSecondsBelowThreshold
-      0.1 s  TripEngineTests.testAShortSpeedDropoutWhileRidingHoldsTheSpeed
+      0.1 s  TrailTests.testAPointCloserThanTheSpacingIsSkipped
+      0.1 s  GPSPlanTests.testTheForegroundIsAlwaysFull
+      0.1 s  GPSPlanTests.testMovingInTheSavingModeWakesTheFullGPS
+      0.1 s  GPSPlanTests.testALongStopTurnsTheGPSOffUntilTheAppOpens
       0.1 s  DialAndFormatTests.testUnitConversions
-      0.1 s  DialAndFormatTests.testDistanceFormat
+      0.1 s  DialAndFormatTests.testTicksNeverCrowd
+      0.1 s  DialAndFormatTests.testPointOnRadius
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
-      0.0 s  TrailTests.testTheMaxMarkerGoesAcrossTheLineAndAwayFromTheMiddle
-      0.0 s  TrailTests.testTheLayoutIsNorthUpAndKeepsTheAspect
       0.0 s  TrailTests.testCodableRoundTrip
-      0.0 s  DialAndFormatTests.testAverageFormat
       0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
       0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
+      0.0 s  TripEngineTests.testSmoothingFollowsTheExponentialAndConverges
+      0.0 s  TripEngineTests.testShortDipDoesNotPause
 
 == metod-och-beslut: success
