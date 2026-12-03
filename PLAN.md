@@ -36,6 +36,9 @@ Klart när:
   2026-12-03 (ägaren): markeringen ligger kvar när kortet dras upp. Till nästa bygge: bakgrundsflaggorna är bara på
   medan GPS går och nollställs när den stängs av; en rapport på Apples forum (iOS 27) såg markeringen fastna med
   flaggorna kvar fast GPS var av.
+- **Bygge 7** uppladdat 2026-12-03 efter ägarens ja: bakgrundsflaggorna bara på medan GPS går (BESLUT B17). Prova
+  efter en omstart av telefonen: öppna appen, dra upp kortet i appväxlaren och se att den blå markeringen försvinner.
+  Tryck inte på markeringen, det öppnar appen och slår på GPS.
 
 ## E3 — Publiceringen
 
