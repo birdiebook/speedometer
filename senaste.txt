@@ -1,14 +1,14 @@
-78727390dee46770c365d1dad6d904e367988f87 main 2026-12-03T21:35:18Z run 47208031903
+549f402a10773b4c5f15f46b9a0b71ec40143cdb main 2026-12-03T21:38:11Z run 47208569332
 == swift-release
-GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 8 s
+GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 12 s
 Långsammast (av 65):
-      0.1 s  DialAndFormatTests.testDistanceFormat
-      0.1 s  TripEngineTests.testLimitsAreInclusive
-      0.1 s  NeedleGlideTests.testNoKinks
+      0.1 s  TripEngineTests.testResetClearsTheTripAndKeepsTheMode
+      0.1 s  DialAndFormatTests.testDurationFormat
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
+      0.0 s  TripEngineTests.testAutoPauseAfterThreeSecondsBelowThreshold
+      0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TrailTests.testCodableRoundTrip
       0.0 s  DialAndFormatTests.testAverageFormat
-      0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
       0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
       0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
