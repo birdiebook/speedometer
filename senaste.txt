@@ -1,15 +1,14 @@
-549f402a10773b4c5f15f46b9a0b71ec40143cdb main 2026-12-03T21:38:11Z run 47208569332
+549f402a10773b4c5f15f46b9a0b71ec40143cdb claude/tender-heisenberg-h7xjhg 2026-12-03T21:38:12Z run 47208568785
 == swift-release
-GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 12 s
+GRÖNT: 65 test, 0 fel, 0 s i testerna, bygget 7 s
 Långsammast (av 65):
-      0.1 s  TripEngineTests.testResetClearsTheTripAndKeepsTheMode
-      0.1 s  DialAndFormatTests.testDurationFormat
+      0.1 s  TrailTests.testCodableRoundTrip
+      0.1 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.1 s  TripEngineTests.testEmptyTrip
+      0.1 s  DialAndFormatTests.testNewNumbersLightUpOneAtATime
       0.0 s  TrailTests.testThinningKeepsTheEndsAndTheGapsAndDoublesTheSpacing
-      0.0 s  TripEngineTests.testAutoPauseAfterThreeSecondsBelowThreshold
-      0.0 s  TripEngineTests.testTripCodableRoundTrip
-      0.0 s  TrailTests.testCodableRoundTrip
       0.0 s  DialAndFormatTests.testAverageFormat
-      0.0 s  TripEngineTests.testTickDoesNothingBeforeTheFirstFix
+      0.0 s  TripEngineTests.testTripCodableRoundTrip
       0.0 s  TripEngineTests.testThreeSecondsWithoutSpeedWhileRidingPauses
       0.0 s  TripEngineTests.testStaysPausedAtOneMeterPerSecond
       0.0 s  TripEngineTests.testSmoothingFollowsTheExponentialAndConverges
@@ -17,5 +16,6 @@ Långsammast (av 65):
       0.0 s  TripEngineTests.testSamplesWithoutAPositionAreIgnored
       0.0 s  TripEngineTests.testRidingWithoutSpeedPausesAfterThreeSecondsAndLosesGPSAfterFifteen
       0.0 s  TripEngineTests.testResumesAtOnePointFour
+      0.0 s  TripEngineTests.testRestoredTripStartsInFindingGPSWithItsNumbers
 
 == metod-och-beslut: success
